@@ -1,0 +1,41 @@
+*{
+  margin: 0;
+  padding: 0;
+  background-color: rgb(18, 19, 18);
+  color: aliceblue;
+}
+html, body{
+  height: 100%;
+  width: 100%;
+}
+.box{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;  
+  align-items: center;
+  height:400px;
+  width:300px;
+  border: 2px solid rgb(147, 147, 147);
+  margin: 20px;
+  padding: 20px;
+}
+.head{
+  font-size: 20px;
+  text-align: center;
+}
+
+ img{
+  height: 70px;
+  width: 70px;
+  border-radius: 50%;
+  border: 3px solid rgb(147, 147, 147);
+  display:flex;
+  justify-content: center;
+  align-items: center;
+}
+.info{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
